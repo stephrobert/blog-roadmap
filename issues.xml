@@ -7,83 +7,39 @@
   <updated>2026-12-04T00:00:00.000Z</updated>
   <entry>
     <id>https://github.com/stephrobert/blog-roadmap/issues?rappel=2026-12-04</id>
-    <title>34 issue(s) ouverte(s) depuis plus de 7 jours</title>
+    <title>36 issue(s) ouverte(s) depuis plus de 7 jours</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc"/>
-    <updated>2026-12-04T12:13:58.620Z</updated>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/234&quot;&gt;#234 [Page] GitLab Certified CI/CD Associate: preparation guide&lt;/a&gt; (8 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/233&quot;&gt;#233 [Amélioration] Protéger une API par jetons d&amp;apos;accès avec Keycloak&lt;/a&gt; (8 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/232&quot;&gt;#232 [Amélioration] OpenID Connect (OIDC) : authentification moderne et SSO&lt;/a&gt; (8 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/224&quot;&gt;#224 [Amélioration] Provisionner avec Ansible depuis Terraform&lt;/a&gt; (13 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/221&quot;&gt;#221 [Outdated] Portainer&lt;/a&gt; (14 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/213&quot;&gt;#213 [Amélioration] Généraliser l&amp;apos;expérience des labs hors du pilote (reliquat #141, #142, #143, #146)&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/212&quot;&gt;#212 [PROOF] Prouver la mission « Encadrer l&amp;apos;usage du cloud : garde-fous, coûts et souveraineté »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/211&quot;&gt;#211 [PROOF] Prouver Relire le code Python d&amp;apos;un autre et faire contrôler le sien&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/210&quot;&gt;#210 [PROOF] Prouver la mission « Défendre une architecture cloud en revue »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/209&quot;&gt;#209 [PROOF] Prouver la mission « Décider d&amp;apos;une architecture cloud cible et écrire la décision »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/208&quot;&gt;#208 [PROOF] Prouver la mission « Concevoir le modèle d&amp;apos;identité et d&amp;apos;accès d&amp;apos;un environnement cloud »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/207&quot;&gt;#207 [PROOF] Prouver la mission « Évaluer une architecture existante et recommander ses évolutions »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/206&quot;&gt;#206 [LAB] Faire pratiquer Placer un workload en zones et régions pour tenir une cible de disponibilité, de RTO et de RPO, et le prouver&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/205&quot;&gt;#205 [PROOF] Prouver la mission « Répartir un service cloud sur plusieurs zones et le restaurer hors du compte »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/204&quot;&gt;#204 [PROOF] Prouver la mission « Concevoir la continuité d&amp;apos;une architecture cloud »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/161&quot;&gt;#161 [Obsolète] Loki : centralisation des logs - Incompatibilité de version avec Grafana, lab impossible à suivre.&lt;/a&gt; (29 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/160&quot;&gt;#160 [Amélioration] Grafana sur Kubernetes : dashboards avec Helm et GitOps&lt;/a&gt; (29 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/145&quot;&gt;#145 [Amélioration] Relier un lab à des variantes de transfert, résultats distincts&lt;/a&gt; (33 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/116&quot;&gt;#116 [Amélioration] Provisionner avec Ansible depuis Terraform&lt;/a&gt; (41 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/104&quot;&gt;#104 [Page] Locals Terraform : valeurs locales et leurs pièges&lt;/a&gt; (42 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/79&quot;&gt;#79 [Guide] Redis et Valkey : cache, persistance et haute disponibilité&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/78&quot;&gt;#78 [Guide] Moteur de workflow (Temporal ou Argo Workflows) : reprise et compensation&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/77&quot;&gt;#77 [Guide] RabbitMQ : files durables, acquittement et dead letter&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/76&quot;&gt;#76 [Guide] Kafka : journal d&amp;apos;événements, partitions, groupes et rétention&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/65&quot;&gt;#65 [QUIZ] Évaluer Construire une image OCI&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/64&quot;&gt;#64 [QUIZ] Évaluer Sécuriser l&amp;apos;installation et les conteneurs&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/63&quot;&gt;#63 [QUIZ] Compléter l’évaluation du parcours Outscale&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/60&quot;&gt;#60 [QUIZ] Évaluer Écrire un outil en ligne de commande testé&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/59&quot;&gt;#59 [QUIZ] Évaluer Lire et transformer des données (JSON, YAML, API)&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/58&quot;&gt;#58 [PROOF] Prouver la mission « Publier un chart Helm de référence pour les équipes »&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/56&quot;&gt;#56 [LAB] Faire pratiquer Diagnostiquer le réseau et lire les journaux&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/55&quot;&gt;#55 [PROOF] Prouver la mission « Standardiser la CI d&amp;apos;une équipe »&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/52&quot;&gt;#52 [PROOF] Prouver la mission « Fournir l&amp;apos;observabilité aux équipes »&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/51&quot;&gt;#51 [LAB] Faire pratiquer Installer et maintenir des logiciels&lt;/a&gt; (58 j)&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-04T18:11:45.921Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/245&quot;&gt;#245 [Amélioration] Le bloc removed Terraform : léguer une ressource sans la détruire&lt;/a&gt; (7 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/243&quot;&gt;#243 [QUIZ] Évaluer Publier une image sur un registre : jeton d&amp;apos;accès, tag et digest&lt;/a&gt; (7 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/242&quot;&gt;#242 [LAB] Faire pratiquer Faire accéder un workload à un service cloud sans identifiant de longue durée sur disque&lt;/a&gt; (7 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/241&quot;&gt;#241 [LAB] Faire pratiquer Exposer une application privée par répartiteur, sonde de santé, DNS, TLS et bordure&lt;/a&gt; (7 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/240&quot;&gt;#240 [LAB] Faire pratiquer Estimer le coût mensuel d&amp;apos;une architecture cloud à partir de grilles tarifaires datées&lt;/a&gt; (7 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/224&quot;&gt;#224 [Amélioration] Provisionner avec Ansible depuis Terraform&lt;/a&gt; (13 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/221&quot;&gt;#221 [Outdated] Portainer&lt;/a&gt; (14 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/213&quot;&gt;#213 [Amélioration] Généraliser l&amp;apos;expérience des labs hors du pilote (reliquat #141, #142, #143, #146)&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/212&quot;&gt;#212 [PROOF] Prouver la mission « Encadrer l&amp;apos;usage du cloud : garde-fous, coûts et souveraineté »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/211&quot;&gt;#211 [PROOF] Prouver Relire le code Python d&amp;apos;un autre et faire contrôler le sien&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/210&quot;&gt;#210 [PROOF] Prouver la mission « Défendre une architecture cloud en revue »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/209&quot;&gt;#209 [PROOF] Prouver la mission « Décider d&amp;apos;une architecture cloud cible et écrire la décision »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/208&quot;&gt;#208 [PROOF] Prouver la mission « Concevoir le modèle d&amp;apos;identité et d&amp;apos;accès d&amp;apos;un environnement cloud »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/207&quot;&gt;#207 [PROOF] Prouver la mission « Évaluer une architecture existante et recommander ses évolutions »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/206&quot;&gt;#206 [LAB] Faire pratiquer Placer un workload en zones et régions pour tenir une cible de disponibilité, de RTO et de RPO, et le prouver&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/205&quot;&gt;#205 [PROOF] Prouver la mission « Répartir un service cloud sur plusieurs zones et le restaurer hors du compte »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/204&quot;&gt;#204 [PROOF] Prouver la mission « Concevoir la continuité d&amp;apos;une architecture cloud »&lt;/a&gt; (15 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/161&quot;&gt;#161 [Obsolète] Loki : centralisation des logs - Incompatibilité de version avec Grafana, lab impossible à suivre.&lt;/a&gt; (29 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/160&quot;&gt;#160 [Amélioration] Grafana sur Kubernetes : dashboards avec Helm et GitOps&lt;/a&gt; (30 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/145&quot;&gt;#145 [Amélioration] Relier un lab à des variantes de transfert, résultats distincts&lt;/a&gt; (33 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/116&quot;&gt;#116 [Amélioration] Provisionner avec Ansible depuis Terraform&lt;/a&gt; (41 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/104&quot;&gt;#104 [Page] Locals Terraform : valeurs locales et leurs pièges&lt;/a&gt; (43 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/79&quot;&gt;#79 [Guide] Redis et Valkey : cache, persistance et haute disponibilité&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/78&quot;&gt;#78 [Guide] Moteur de workflow (Temporal ou Argo Workflows) : reprise et compensation&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/77&quot;&gt;#77 [Guide] RabbitMQ : files durables, acquittement et dead letter&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/76&quot;&gt;#76 [Guide] Kafka : journal d&amp;apos;événements, partitions, groupes et rétention&lt;/a&gt; (56 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/65&quot;&gt;#65 [QUIZ] Évaluer Construire une image OCI&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/64&quot;&gt;#64 [QUIZ] Évaluer Sécuriser l&amp;apos;installation et les conteneurs&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/63&quot;&gt;#63 [QUIZ] Compléter l’évaluation du parcours Outscale&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/60&quot;&gt;#60 [QUIZ] Évaluer Écrire un outil en ligne de commande testé&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/59&quot;&gt;#59 [QUIZ] Évaluer Lire et transformer des données (JSON, YAML, API)&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/58&quot;&gt;#58 [PROOF] Prouver la mission « Publier un chart Helm de référence pour les équipes »&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/56&quot;&gt;#56 [LAB] Faire pratiquer Diagnostiquer le réseau et lire les journaux&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/55&quot;&gt;#55 [PROOF] Prouver la mission « Standardiser la CI d&amp;apos;une équipe »&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/52&quot;&gt;#52 [PROOF] Prouver la mission « Fournir l&amp;apos;observabilité aux équipes »&lt;/a&gt; (58 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/51&quot;&gt;#51 [LAB] Faire pratiquer Installer et maintenir des logiciels&lt;/a&gt; (58 j)&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/257</id>
-    <title>#257 [Amélioration] Prévenir l&apos;apprenant quand une leçon lue est réécrite ou fusionnée</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/257"/>
-    <updated>2026-12-04T10:28:34.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, priority:medium, area:site, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 0 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
+    <id>https://github.com/stephrobert/blog-roadmap/issues/258</id>
+    <title>#258 [Recherche] La recherche du site ne renvoie pas les pages correspondant au terme recherché</title>
+    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/258"/>
+    <updated>2026-12-04T15:46:17.000Z</updated>
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:bug&lt;/strong&gt; &amp;middot; ouverte depuis 0 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### De quoi s&amp;apos;agit-il / What is it about
 
-Toutes les leçons des formations (suivi « Marquer comme lu » et quiz).
+### Description
+La recherche du site (Ctrl+K) ne renvoie pas les pages qui correspondent au terme
+recherché, alors que ces pages existent et sont en ligne. Le lecteur peut ainsi
+conclure à tort qu&amp;apos;un sujet n&amp;apos;est pas traité sur le site.
 
-### URL
+### Portée
+Le défaut touche le moteur de recherche, commun à toutes les pages du site,
+et non une page en particulier.
 
-https://www.stephane-robert.info/mon-apprentissage/
-
-### Constat
-
-Soulevé par @klaxonn dans #245. Quand une leçon est réécrite ou fusionnée, l&amp;apos;apprenant n&amp;apos;est pas prévenu, et rien sur le site n&amp;apos;explique ce que devient sa progression. État relevé dans le code le 2026-12-04 :
-
-- **Leçon réécrite à la même adresse** : elle reste cochée « lu », sans aucun signe que son contenu a changé depuis la lecture.
-- **Leçon fusionnée dans une autre** (ancienne adresse redirigée en 301) : la coche n&amp;apos;es&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/255</id>
-    <title>#255 [Amélioration] gestion de la casse lors de la connexion</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/255"/>
-    <updated>2026-12-03T09:46:45.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement&lt;/strong&gt; &amp;middot; ouverte depuis 1 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
-
-_No response_
-
-### URL de la page / Page URL
-
-https://connexion.stephane-robert.info/login
-
-### Ce qui gêne aujourd&amp;apos;hui / What gets in the way
-
-Actuellement, la saisie du login supporte la sensibilité à la casse.
-cela ne devrait pas, vu qu&amp;apos;un email est insensible à la casse.
-que mon email soit  toto@domain.fr ou toto@domain.Fr ne devrait pas empêcher de se connecter.
-Bon c&amp;apos;est pas vraiment une erreur en soit, on est d&amp;apos;accord. 
-Bravo pour votre site.
-
-### Amélioration proposée / Proposed improvement
-
-Ne plus supporter la casse lors de la saisie du login.
-
-### Ce que&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/253</id>
-    <title>#253 [Amélioration] Vérifier les noms des volumes avant une restauration Compose</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/253"/>
-    <updated>2026-12-02T13:01:54.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;area:containers, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 1 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
-
-Sauvegarder et restaurer une application
-
-### URL de la page / Page URL
-
-https://www.stephane-robert.info/docs/conteneurs/orchestrateurs/docker-compose/sauvegarder-et-restaurer/
-
-### Ce qui gêne aujourd&amp;apos;hui / What gets in the way
-
-Dans l&amp;apos;exercice, les volumes préfixés par le nom du projet isolent bien la cible. Un lecteur qui adapte l&amp;apos;exercice à sa propre stack pourrait toutefois réutiliser un volume de la source sur le même moteur Docker si sa configuration contient un `name:` explicite ou un volume `external`.
-
-MOTSELL Engineering a vérifié ce cas sur un modèle f&lt;/p&gt;</content>
+### Exemple pour reproduire
+1. Aller sur https://www.stephane-robert.info/docs/
+2. Ouvrir la recherche (Ctrl+K)
+3. Taper un terme correspondant à un sujet traité, par exemple « 0penshift »
+4. Aucun rés&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://github.com/stephrobert/blog-roadmap/issues/251</id>
     <title>#251 [Page] Terraform + libvirt (KVM) : déployer des VMs avec Cloud-Init</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/251"/>
     <updated>2026-11-30T17:09:21.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 3 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 4 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
 
 Terraform + libvirt (KVM) : déployer des VMs avec Cloud-Init
 
@@ -108,36 +64,11 @@ L&amp;apos;erreur se produit initialement sur l&amp;apos;image de base :
 libvirt_cloud&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/247</id>
-    <title>#247 [Amélioration] Claude Code : workflows concrets, debug, refactor, test, doc, PR</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/247"/>
-    <updated>2026-11-27T21:38:38.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
-
-Claude Code : workflows concrets, debug, refactor, test, doc, PR
-
-### URL de la page / Page URL
-
-https://www.stephane-robert.info/docs/developper/autres-outils/claude-code/workflows-concrets-claude-code/
-
-### Ce qui gêne aujourd&amp;apos;hui / What gets in the way
-
-lecon 3.4 ( Claude Code : workflows concrets, debug, refactor, test, doc, PR )
-
-il est écrit &amp;quot; Vous avez installé les briques : CLAUDE.md, .claude/rules/, skills, hooks, settings.json. &amp;quot;
-
-sauf que les briques ne sont vue que dans la formation au point 
-4.x &amp;quot; Configuration et gouvernance&amp;quot;
-et 
-6.x &amp;quot; 
-Étendre Claude&lt;/p&gt;</content>
-  </entry>
-  <entry>
     <id>https://github.com/stephrobert/blog-roadmap/issues/245</id>
     <title>#245 [Amélioration] Le bloc removed Terraform : léguer une ressource sans la détruire</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/245"/>
     <updated>2026-12-04T10:29:47.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, area:terraform, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 3 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, area:terraform, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 7 j &amp;middot; 3 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
 
 Le bloc removed Terraform : léguer une ressource sans la détruire
 
@@ -156,30 +87,11 @@ Fusionner les deux leçons
 #&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/244</id>
-    <title>#244 [Amélioration] GitLab CI : durcir vos pipelines en 10 mesures</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/244"/>
-    <updated>2026-11-27T14:30:27.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
-
-GitLab CI : durcir vos pipelines en 10 mesures
-
-### URL de la page / Page URL
-
-https://www.stephane-robert.info/docs/pipeline-cicd/gitlab/securite/durcissement/
-
-### Ce qui gêne aujourd&amp;apos;hui / What gets in the way
-
-La question (un peu un point de détail) concerne la mesure 2 (Mesure 2, Désactiver le mode privileged sur les runners).
-
-La doc officielle de gitlab propose également comme solution pour le build d&amp;apos;image docker la possibiliité d&amp;apos;utiliser le service docker-in-docker en mode rootless, en filtrant les services privilégiés uniquement sur des images rootless, &lt;/p&gt;</content>
-  </entry>
-  <entry>
     <id>https://github.com/stephrobert/blog-roadmap/issues/243</id>
     <title>#243 [QUIZ] Évaluer Publier une image sur un registre : jeton d&apos;accès, tag et digest</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/243"/>
     <updated>2026-11-27T13:09:41.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:containers, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:containers, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 7 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
 
 Créer l’évaluation qui permet de confirmer la compétence `container.image.publish`.
 
@@ -199,7 +111,7 @@ Créer l’évaluation qui permet de confirmer la compétence `container.image.p
     <title>#242 [LAB] Faire pratiquer Faire accéder un workload à un service cloud sans identifiant de longue durée sur disque</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/242"/>
     <updated>2026-11-27T13:09:40.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:cloud, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:cloud, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 7 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
 
 Faire pratiquer la compétence `cloud.workload.identity` en lab guidé.
 
@@ -219,7 +131,7 @@ Faire pratiquer la compétence `cloud.workload.identity` en lab guidé.
     <title>#241 [LAB] Faire pratiquer Exposer une application privée par répartiteur, sonde de santé, DNS, TLS et bordure</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/241"/>
     <updated>2026-11-27T13:09:39.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:cloud, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:cloud, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 7 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
 
 Faire pratiquer la compétence `cloud.exposure.design` en lab guidé.
 
@@ -239,7 +151,7 @@ Faire pratiquer la compétence `cloud.exposure.design` en lab guidé.
     <title>#240 [LAB] Faire pratiquer Estimer le coût mensuel d&apos;une architecture cloud à partir de grilles tarifaires datées</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/240"/>
     <updated>2026-11-27T13:09:38.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:cloud, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 6 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-request, priority:medium, area:cloud, source:automated&lt;/strong&gt; &amp;middot; ouverte depuis 7 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;## Objectif
 
 Faire pratiquer la compétence `cloud.cost.estimate` en lab guidé.
 
@@ -253,83 +165,6 @@ Faire pratiquer la compétence `cloud.cost.estimate` en lab guidé.
 - `cloud.cost.estimate` · cloud-engineer : indispensable, niveau 3
 - priorité : P1
 - score : 10 (indispensable (+5), 2 métiers (+2), sans pratiq&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/234</id>
-    <title>#234 [Page] GitLab Certified CI/CD Associate: preparation guide</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/234"/>
-    <updated>2026-11-26T01:23:27.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 8 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page
-
-GitLab Certified CI/CD Associate: preparation guide
-
-### URL
-
-https://www.stephane-robert.info/en/docs/pipeline-cicd/gitlab/certifications/cicd-associate/
-
-### Section
-
-_No response_
-
-### What you found
-
-Exam states 50 questions, there are 30 questions on the practice exam.
-
-### What you expected
-
-50 question practice exam.
-
-### Anything else
-
-Great quiz and thank you for putting it together. Attempted to buy you a coffee, address is not being accepted no matter what format I try it in.
-
-### Page language
-
-en
-
-### Page id
-
-en/docs/pipeline-cicd/gitlab/certifications/cicd-associate&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/233</id>
-    <title>#233 [Amélioration] Protéger une API par jetons d&apos;accès avec Keycloak</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/233"/>
-    <updated>2026-11-25T14:31:54.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 8 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
-
-Protéger une API par jetons d&amp;apos;accès avec Keycloak
-
-### URL de la page / Page URL
-
-https://www.stephane-robert.info/docs/services/identite/keycloak/proteger-une-api/
-
-### Ce qui gêne aujourd&amp;apos;hui / What gets in the way
-
-Dans la réalité, on va rarement implémenter nativement un client OIDC &amp;quot;à la main&amp;quot;, comme avec tes snippets Node.js. On va souvent déléguer cela à un module type mod_auth_openidc (httpd) ou lua_resty_openidc (nginx), ou encore OAuth2-proxy, surtout dans le cas de composants sur étagères.
-
-### Amélioration proposée / Proposed improvement
-
-Ajouter un par&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://github.com/stephrobert/blog-roadmap/issues/232</id>
-    <title>#232 [Amélioration] OpenID Connect (OIDC) : authentification moderne et SSO</title>
-    <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/232"/>
-    <updated>2026-11-25T14:22:48.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 8 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
-
-OpenID Connect (OIDC) : authentification moderne et SSO
-
-### URL de la page / Page URL
-
-https://www.stephane-robert.info/docs/services/identite/fondamentaux/oidc/
-
-### Ce qui gêne aujourd&amp;apos;hui / What gets in the way
-
-C&amp;apos;est un point de vue niveau &amp;quot;expert&amp;quot; ne gênant pas la compréhension générale du sujet. Bien que SAML soit effectivement moins utilisé (moins sexy, JSON vs XML), il repose sur SOAP, donc tout passe par le navigateur. **Il permet donc des fédérations d&amp;apos;identités sans flux réseau direct entre les IdP.**
-
-Très concrètement, pas d&amp;apos;échange serveur à serveur.&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://github.com/stephrobert/blog-roadmap/issues/224</id>
@@ -585,7 +420,7 @@ Echantillon de logs &lt;/p&gt;</content>
     <title>#160 [Amélioration] Grafana sur Kubernetes : dashboards avec Helm et GitOps</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/160"/>
     <updated>2026-11-04T12:23:24.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 29 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 30 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Titre de la page / Page
 
 Grafana sur Kubernetes : dashboards avec Helm et GitOps
 
@@ -642,7 +477,7 @@ Mon problème était que la VM se déployait sans souci via Terraform, mais apr�
     <title>#104 [Page] Locals Terraform : valeurs locales et leurs pièges</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/104"/>
     <updated>2026-11-09T09:25:40.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, priority:low, area:terraform, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 42 j &amp;middot; 2 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:enhancement, priority:low, area:terraform, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 43 j &amp;middot; 2 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
 
 Locals Terraform : valeurs locales et leurs pièges
 
