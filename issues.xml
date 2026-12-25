@@ -9,7 +9,7 @@
     <id>https://github.com/stephrobert/blog-roadmap/issues?rappel=2026-12-25</id>
     <title>46 issue(s) ouverte(s) depuis plus de 7 jours</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc"/>
-    <updated>2026-12-25T00:22:22.820Z</updated>
+    <updated>2026-12-25T06:14:37.262Z</updated>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/287&quot;&gt;#287 [Amélioration] Extraire du contenu web pour un pipeline RAG&lt;/a&gt; (7 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/284&quot;&gt;#284 [Amélioration] Intégrer HashiCorp Vault ou OpenBao avec Ansible : lookup, AppRole, KV v2&lt;/a&gt; (9 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/282&quot;&gt;#282 [Page] Prompting avancé : CoT, Self-Consistency et ReAct&lt;/a&gt; (10 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/276&quot;&gt;#276 [Amélioration] Jobs et contrôle des tâches dans le shell&lt;/a&gt; (17 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/275&quot;&gt;#275 [Amélioration] Épreuve Terraform : reprendre l&amp;apos;exploitation d&amp;apos;une plateforme&lt;/a&gt; (17 j)&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stephrobert/blog-roadmap/issues/269&quot;&gt;#269 [Amélioration] Vi sous Linux : modes, commandes essentielles et comment sortir
 
 
@@ -83,7 +83,7 @@ tokenizer = AutoTokenizer.from_pretrained(model_id)
     <title>#296 All pages should have AI disclosure where appropriate</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/296"/>
     <updated>2026-12-24T02:39:40.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error&lt;/strong&gt; &amp;middot; ouverte depuis 0 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error&lt;/strong&gt; &amp;middot; ouverte depuis 1 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page
 
 n/a
 
@@ -212,7 +212,7 @@ Tout d&amp;apos;abord, merci pour la qualité de ta for&lt;/p&gt;</content>
     <title>#292 [Page] Découvrir une collection Ansible : ansible-galaxy collection list, info, structure standard, FQCN</title>
     <link rel="alternate" type="text/html" href="https://github.com/stephrobert/blog-roadmap/issues/292"/>
     <updated>2026-12-22T06:03:03.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error, area:ansible, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 2 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
+    <content type="html">&lt;p&gt;&lt;strong&gt;type:content-error, area:ansible, source:reader&lt;/strong&gt; &amp;middot; ouverte depuis 3 j &amp;middot; 0 commentaire(s)&lt;/p&gt;&lt;p&gt;### Page concernée / Page
 
 Découvrir une collection Ansible : ansible-galaxy collection list, info, structure standard, FQCN
 
